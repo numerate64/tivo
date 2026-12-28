@@ -1,16 +1,16 @@
 {
   "ok": true,
-  "updatedAt": "2026-12-16T04:30:20.245Z",
-  "sourceUpdatedAt": "2026-12-16T04:30:20.173Z",
-  "sourceCacheUpdatedAt": "2026-12-16T04:30:20.173Z",
+  "updatedAt": "2026-12-28T21:30:24.325Z",
+  "sourceUpdatedAt": "2026-12-28T21:30:24.255Z",
+  "sourceCacheUpdatedAt": "2026-12-28T21:30:24.255Z",
   "source": "Local TiVo API",
-  "totalItems": 1635,
-  "loadedItems": 1635,
+  "totalItems": 1629,
+  "loadedItems": 1629,
   "cached": false,
   "storage": {
-    "usedBytes": 3928290754560,
+    "usedBytes": 3910349619200,
     "totalBytes": 6597069766656,
-    "availableBytes": 2668779012096,
+    "availableBytes": 2686720147456,
     "knownTotal": true
   },
   "shows": [
@@ -279,18 +279,6 @@
       "captureDate": "2026-11-17T00:59:58.000Z"
     },
     {
-      "title": "Professor T",
-      "episodeTitle": "Cipher",
-      "description": "A brutal murder on a golf course, cryptic ciphers and rising tensions put Jasper, Maiya and Dan in the crosshairs as loyalties fracture and fears of a serial killer grow. Copyright Rovi, Inc.",
-      "sourceChannel": "1044",
-      "sourceStation": "WGBXDT",
-      "rating": "TV-MA",
-      "isSuggestion": false,
-      "durationMs": 3599000,
-      "sizeBytes": 1782579200,
-      "captureDate": "2026-11-16T04:59:58.000Z"
-    },
-    {
       "title": "Tracker",
       "episodeTitle": "Blind Spot",
       "description": "When Reenie enlists Colter's help to locate her mentor's estranged daughter, the search uncovers a dangerous conspiracy. Copyright Rovi, Inc.",
@@ -339,18 +327,6 @@
       "captureDate": "2026-11-10T00:59:58.000Z"
     },
     {
-      "title": "Professor T",
-      "episodeTitle": "Ghostwriter",
-      "description": "When Jasper's former mentor is murdered, a suspect is arrested, but the truth hides darker secrets. As danger closes in, Jasper risks everything to expose the killer. Copyright Rovi, Inc.",
-      "sourceChannel": "1044",
-      "sourceStation": "WGBXDT",
-      "rating": "TV-MA",
-      "isSuggestion": false,
-      "durationMs": 3599000,
-      "sizeBytes": 1782579200,
-      "captureDate": "2026-11-09T04:59:58.000Z"
-    },
-    {
       "title": "Grey's Anatomy",
       "episodeTitle": "Love on the Brain",
       "description": "Amelia sees a young patient with an extremely rare condition, and Bailey receives unfavorable feedback from a TA at school. Jo attends a birth trauma support group, and the Olympic floor is rocked by family drama. Copyright Rovi, Inc.",
@@ -385,18 +361,6 @@
       "durationMs": 3479000,
       "sizeBytes": 1006632960,
       "captureDate": "2026-11-02T07:04:58.000Z"
-    },
-    {
-      "title": "Professor T",
-      "episodeTitle": "Retreat",
-      "description": "A death at a spiritual retreat seems simple until secrets emerge. As tensions rise, Jasper faces a deepening mystery, Lady Cynthia's enigmatic games and his own unravelling emotions. Copyright Rovi, Inc.",
-      "sourceChannel": "1044",
-      "sourceStation": "WGBXDT",
-      "rating": "TV-MA",
-      "isSuggestion": false,
-      "durationMs": 3599000,
-      "sizeBytes": 1782579200,
-      "captureDate": "2026-11-02T04:59:58.000Z"
     },
     {
       "title": "Tracker",
@@ -543,18 +507,6 @@
       "captureDate": "2026-10-26T06:04:58.000Z"
     },
     {
-      "title": "Professor T",
-      "episodeTitle": "The Ring",
-      "description": "A boxing champ is found murdered, Adelaide's health declines and Dan's romance hits trouble when Chloe links Leonie's father to a crime family. Jasper faces loss and tough choices. Copyright Rovi, Inc.",
-      "sourceChannel": "1044",
-      "sourceStation": "WGBXDT",
-      "rating": "TV-MA",
-      "isSuggestion": false,
-      "durationMs": 3600000,
-      "sizeBytes": 1782579200,
-      "captureDate": "2026-10-26T03:59:58.000Z"
-    },
-    {
       "title": "Tracker",
       "episodeTitle": "Purification",
       "description": "When a woman disappears after helping a terrified teenage runaway, Colter uncovers a disturbing case of abuse and embarks on a desperate search to save them both. Copyright Rovi, Inc.",
@@ -661,18 +613,6 @@
       "durationMs": 3479000,
       "sizeBytes": 1006632960,
       "captureDate": "2026-10-19T06:04:58.000Z"
-    },
-    {
-      "title": "Professor T",
-      "episodeTitle": "Natural Causes",
-      "description": "Jasper and Helena test their new romance at a luxury spa, but two suspicious deaths pull Jasper into a mystery. Meanwhile, Dan meets Leonie and wonders if he can love again. Copyright Rovi, Inc.",
-      "sourceChannel": "1044",
-      "sourceStation": "WGBXDT",
-      "rating": "TV-MA",
-      "isSuggestion": false,
-      "durationMs": 3600000,
-      "sizeBytes": 1782579200,
-      "captureDate": "2026-10-19T03:59:58.000Z"
     },
     {
       "title": "Tracker",
@@ -1587,18 +1527,6 @@
       "captureDate": "2026-05-04T00:58:58.000Z"
     },
     {
-      "title": "The Devil Wears Prada",
-      "episodeTitle": "",
-      "description": "A college grad gets her first job as an assistant to a tempestuously toxic editrix at a fashion magazine. Meryl Streep gives a haute-couture-de-force performance as the boss from hell in this caustically hilarious adaptation. Copyright Rovi, Inc.",
-      "sourceChannel": "805",
-      "sourceStation": "WCVBDT",
-      "rating": "TV-PG",
-      "isSuggestion": false,
-      "durationMs": 8858000,
-      "sizeBytes": 7507804160,
-      "captureDate": "2026-05-04T00:31:58.000Z"
-    },
-    {
       "title": "Grey's Anatomy",
       "episodeTitle": "Through the Fire",
       "description": "A Station 19 firefighter lands in the ER for severe burn treatment, and the team treats an elderly patient impaled by an art structure. A Fox Foundation innovation competition reunites Meredith and Bailey. Copyright Rovi, Inc.",
@@ -1815,18 +1743,6 @@
       "captureDate": "2026-04-13T00:59:58.000Z"
     },
     {
-      "title": "Tracker",
-      "episodeTitle": "Struck",
-      "description": "A pregnant wife reaches out to Colter to find her missing husband. Copyright Rovi, Inc.",
-      "sourceChannel": "1004",
-      "sourceStation": "WBZDT",
-      "rating": "TV-14",
-      "isSuggestion": false,
-      "durationMs": 5401000,
-      "sizeBytes": 4519362560,
-      "captureDate": "2026-04-13T00:59:58.000Z"
-    },
-    {
       "title": "NCIS",
       "episodeTitle": "Knick-Knack",
       "description": "A murder aboard a museum ship becomes a cryptic treasure hunt when a dying Navy captain leaves a final clue. To solve it, the team must decode what was worth killing and dying. Copyright Rovi, Inc.",
@@ -1885,6 +1801,18 @@
       "durationMs": 3779000,
       "sizeBytes": 3198156800,
       "captureDate": "2026-04-03T01:59:58.000Z"
+    },
+    {
+      "title": "NCIS",
+      "episodeTitle": "Fleeting",
+      "description": "Navy Week turns electric when a stolen squad car flips and reveals a sailor stabbed in the trunk. As D.C. spirals into chaos, the team chases a killer while carrying the weight of recent events. Copyright Rovi, Inc.",
+      "sourceChannel": "1012",
+      "sourceStation": "WPRIDT",
+      "rating": "TV-14",
+      "isSuggestion": false,
+      "durationMs": 3592000,
+      "sizeBytes": 2998927360,
+      "captureDate": "2026-03-31T23:59:58.000Z"
     },
     {
       "title": "NCIS",
