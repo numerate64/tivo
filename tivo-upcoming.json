@@ -1,8 +1,8 @@
 {
   "ok": true,
-  "updatedAt": "2026-12-30T06:00:16.273Z",
-  "sourceUpdatedAt": "2026-12-30T06:00:01.905Z",
-  "sourceCacheUpdatedAt": "2026-12-30T06:00:01.905Z",
+  "updatedAt": "2026-12-30T06:30:18.810Z",
+  "sourceUpdatedAt": "2026-12-30T06:30:01.722Z",
+  "sourceCacheUpdatedAt": "2026-12-30T06:30:01.722Z",
   "source": "Local TiVo API",
   "totalItems": 12,
   "loadedItems": 12,
@@ -16,7 +16,7 @@
       "sourceStation": "SYFYHD-E",
       "rating": "",
       "state": "inProgress",
-      "durationMs": 11232000,
+      "durationMs": 13125000,
       "scheduledStartTime": "2026-12-30T02:50:00.000Z",
       "scheduledEndTime": "2026-12-30T06:35:00.000Z",
       "isInProgress": true
