@@ -1,16 +1,16 @@
 {
   "ok": true,
-  "updatedAt": "2026-12-30T05:00:18.354Z",
-  "sourceUpdatedAt": "2026-12-30T05:00:18.283Z",
-  "sourceCacheUpdatedAt": "2026-12-30T05:00:18.283Z",
+  "updatedAt": "2026-12-30T05:30:16.645Z",
+  "sourceUpdatedAt": "2026-12-30T05:30:16.564Z",
+  "sourceCacheUpdatedAt": "2026-12-30T05:30:16.564Z",
   "source": "Local TiVo API",
   "totalItems": 1630,
   "loadedItems": 1630,
   "cached": false,
   "storage": {
-    "usedBytes": 3914816552960,
+    "usedBytes": 3915823185920,
     "totalBytes": 6597069766656,
-    "availableBytes": 2682253213696,
+    "availableBytes": 2681246580736,
     "knownTotal": true
   },
   "shows": [
@@ -22,8 +22,8 @@
       "sourceStation": "SYFYHD-E",
       "rating": "TV-MA",
       "isSuggestion": false,
-      "durationMs": 7605000,
-      "sizeBytes": 4267704320,
+      "durationMs": 9324000,
+      "sizeBytes": 5274337280,
       "captureDate": "2026-12-30T02:49:58.000Z"
     },
     {
