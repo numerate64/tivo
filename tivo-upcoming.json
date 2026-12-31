@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "updatedAt": "2026-12-31T06:30:21.308Z",
-  "sourceUpdatedAt": "2026-12-31T06:30:02.198Z",
-  "sourceCacheUpdatedAt": "2026-12-31T06:30:02.198Z",
+  "updatedAt": "2026-12-31T09:30:21.924Z",
+  "sourceUpdatedAt": "2026-12-31T09:30:02.166Z",
+  "sourceCacheUpdatedAt": "2026-12-31T09:30:02.166Z",
   "source": "Local TiVo API",
-  "totalItems": 15,
-  "loadedItems": 15,
+  "totalItems": 12,
+  "loadedItems": 12,
   "cached": false,
   "shows": [
     {
@@ -147,47 +147,8 @@
       "rating": "",
       "state": "scheduled",
       "durationMs": 4200000,
-      "scheduledStartTime": "2027-01-13T21:30:00.000Z",
-      "scheduledEndTime": "2027-01-13T22:40:00.000Z",
-      "isInProgress": false
-    },
-    {
-      "title": "The Equalizer",
-      "episodeTitle": "",
-      "description": "A former CIA operative uses her extensive skills to help those with nowhere else to turn.",
-      "sourceChannel": "1628",
-      "sourceStation": "BETHER",
-      "rating": "",
-      "state": "scheduled",
-      "durationMs": 4200000,
       "scheduledStartTime": "2027-01-13T22:40:00.000Z",
       "scheduledEndTime": "2027-01-13T23:50:00.000Z",
-      "isInProgress": false
-    },
-    {
-      "title": "The Equalizer",
-      "episodeTitle": "",
-      "description": "A former CIA operative uses her extensive skills to help those with nowhere else to turn.",
-      "sourceChannel": "1628",
-      "sourceStation": "BETHER",
-      "rating": "",
-      "state": "scheduled",
-      "durationMs": 4200000,
-      "scheduledStartTime": "2027-01-13T22:40:00.000Z",
-      "scheduledEndTime": "2027-01-13T23:50:00.000Z",
-      "isInProgress": false
-    },
-    {
-      "title": "The Equalizer",
-      "episodeTitle": "",
-      "description": "A former CIA operative uses her extensive skills to help those with nowhere else to turn.",
-      "sourceChannel": "1628",
-      "sourceStation": "BETHER",
-      "rating": "",
-      "state": "scheduled",
-      "durationMs": 4200000,
-      "scheduledStartTime": "2027-01-13T23:50:00.000Z",
-      "scheduledEndTime": "2027-01-14T01:00:00.000Z",
       "isInProgress": false
     },
     {
