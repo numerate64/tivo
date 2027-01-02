@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "updatedAt": "2027-01-01T07:00:23.786Z",
-  "sourceUpdatedAt": "2027-01-01T07:00:01.796Z",
-  "sourceCacheUpdatedAt": "2027-01-01T07:00:01.796Z",
+  "updatedAt": "2027-01-02T05:30:16.694Z",
+  "sourceUpdatedAt": "2027-01-02T05:30:01.856Z",
+  "sourceCacheUpdatedAt": "2027-01-02T05:30:01.856Z",
   "source": "Local TiVo API",
-  "totalItems": 16,
-  "loadedItems": 16,
+  "totalItems": 17,
+  "loadedItems": 17,
   "cached": false,
   "shows": [
     {
@@ -214,6 +214,19 @@
       "durationMs": 4200000,
       "scheduledStartTime": "2027-01-14T23:50:00.000Z",
       "scheduledEndTime": "2027-01-15T01:00:00.000Z",
+      "isInProgress": false
+    },
+    {
+      "title": "Grey's Anatomy",
+      "episodeTitle": "Take a Chance on Me",
+      "description": "As Wes remains under Grey Sloan's care, someone from his past reappears. Meanwhile, Meredith returns to supervise a complicated case, and Link takes steps toward recovery.",
+      "sourceChannel": "1005",
+      "sourceStation": "WCVBDT",
+      "rating": "",
+      "state": "scheduled",
+      "durationMs": 3780000,
+      "scheduledStartTime": "2027-01-15T03:00:00.000Z",
+      "scheduledEndTime": "2027-01-15T04:03:00.000Z",
       "isInProgress": false
     }
   ]
